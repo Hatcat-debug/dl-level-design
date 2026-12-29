@@ -6,13 +6,17 @@
 
 ## 安装
 
-先为 Git 配置有权访问此私有仓库的 GitHub 账号。进入助手支持的用户级或项目级 Skills 目录，再执行以下命令。
+无需登录 GitHub。选择助手支持的用户级或项目级 Skills 目录。若该目录已有同名定制版，请保留原目录，另选安装位置。
+
+**使用 Git**　进入选定的 Skills 目录，执行以下命令。
 
 ```sh
-git clone https://github.com/Hatcat-debug/dl-level-design.git dl-level-design
+git clone https://github.com/Hatcat-debug/dl-level-design.git
 ```
 
-也可下载 ZIP，解压后将目录改名为 `dl-level-design`。确保 [SKILL.md](SKILL.md)、`references/` 和 `assets/` 直接位于该目录下。若已有同名定制版，请保留原目录，另选安装位置。
+**下载 ZIP**　[下载 main 分支的 ZIP 压缩包](https://github.com/Hatcat-debug/dl-level-design/archive/refs/heads/main.zip)，解压后将 `dl-level-design-main` 文件夹改名为 `dl-level-design`，移入选定的 Skills 目录。
+
+安装完成后，确保 [SKILL.md](SKILL.md)、`references/` 和 `assets/` 直接位于 `dl-level-design` 目录下。
 
 按助手的方式刷新技能列表或新开会话，显式调用 `dl-level-design`。若助手支持读取本地文件但不会自动发现 Skill，可直接让它读取 `SKILL.md`，并按任务打开相对路径下的参考文档。
 
